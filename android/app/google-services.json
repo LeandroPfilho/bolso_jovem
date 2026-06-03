@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "400872186505",
+    "project_id": "bolso-jovem-app",
+    "storage_bucket": "bolso-jovem-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400872186505:android:93c396983ae3172eb25c58",
+        "android_client_info": {
+          "package_name": "com.example.bolso_jovem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "400872186505-kigm0610lb9ljjtp6krpafiulapnrhbl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb0lqzf4xqloXrKb2_3wcDESnEXyA4eEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "400872186505-kigm0610lb9ljjtp6krpafiulapnrhbl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
